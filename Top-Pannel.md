@@ -1,14 +1,13 @@
 ![Top pannel](https://github.com/RJMVisser/Arch-Rice/blob/master/toppannel.png)
-<p align="center">
-<img src="https://placehold.it/15/fb5700/000000?text=+"> Layout indicator
-<img src="https://placehold.it/15/00fb02/000000?text=+"> Workspace indicator
-<img src="https://placehold.it/15/fb0000/000000?text=+"> Trays
-<img src="https://placehold.it/15/fbf100/000000?text=+"> Tray counter and show/hide button for trays
+<p>
+<img src="https://placehold.it/15/fb5700/000000?text=+"> Layout indicator <br />
+<img src="https://placehold.it/15/00fb02/000000?text=+"> Workspace indicator <br />
+<img src="https://placehold.it/15/fb0000/000000?text=+"> Trays <br />
+<img src="https://placehold.it/15/fbf100/000000?text=+"> Tray counter and show/hide button for trays 
 </p>
 <br />
-<br />
 
-| Packages |Discription|
+| Tray packages |Discription|
 |---|---|
 |[birdtray](https://github.com/gyunaev/birdtray)|Thunderbird with a system tray icon.|
 |kdeconnect|Adds communication between KDE and your smartphone.|
