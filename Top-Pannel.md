@@ -1,8 +1,8 @@
 ![Top pannel](https://github.com/RJMVisser/Arch-Rice/blob/master/toppannel.png)
 <p align="center">
-<img src="https://placehold.it/15/fb5700/000000?text=+"> Layout indicator &nbsp;
-<img src="https://placehold.it/15/00fb02/000000?text=+"> Workspace indicator &nbsp;
-<img src="https://placehold.it/15/fb0000/000000?text=+"> Trays &nbsp;
+<img src="https://placehold.it/15/fb5700/000000?text=+"> Layout indicator
+<img src="https://placehold.it/15/00fb02/000000?text=+"> Workspace indicator
+<img src="https://placehold.it/15/fb0000/000000?text=+"> Trays
 <img src="https://placehold.it/15/fbf100/000000?text=+"> Tray counter and show/hide button for trays
 </p>
 <br />
